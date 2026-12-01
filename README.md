@@ -37,7 +37,8 @@ See the **Wiki** tab at the top of this repository.
 
 ---
 ## Downloads
-- [Dockerhub](https://hub.docker.com/repository/docker/planetaryutilities/kotar/general)
+- [Dockerhub](https://hub.docker.com/r/planetaryutilities/kotar)
+- [Releases](https://github.com/planetaryutilities/kotar-support/releases) - image digests and SBOMs
 - Desktop - To be announced
 
 ---
