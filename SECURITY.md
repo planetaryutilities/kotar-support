@@ -10,9 +10,7 @@ Public disclosure may expose users or systems to unnecessary risk.
 
 Please report suspected vulnerabilities privately using the designated Starforge security contact:
 
-**Email:** security@YOUR-DOMAIN.example
-
-Replace the address above with the appropriate security contact before publishing this repository.
+**Email:** [security@planetaryutilities.com](mailto:security@planetaryutilities.com)
 
 ---
 
@@ -83,9 +81,30 @@ Third-party products, browsers, operating systems, hosting providers, plugins, l
 
 Security updates are generally provided for versions of Starforge Kotar that are currently supported.
 
-Specific supported-version information may be published separately in release documentation.
+The supported version is the latest release on the [Releases](https://github.com/planetaryutilities/kotar-support/releases) page.
 
 Users are encouraged to use a current supported release.
+
+---
+
+## Software Bill of Materials
+
+Each release lists the digest of the Community image `planetaryutilities/kotar` and attaches its SBOMs in CycloneDX and SPDX format. The same SBOMs are attached to the image in the registry.
+
+Check that a pulled image is the released one (the digest must match the release):
+
+```
+docker pull planetaryutilities/kotar:<version>-static
+docker inspect --format '{{index .RepoDigests 0}}' planetaryutilities/kotar:<version>-static
+```
+
+Read the SBOMs from the registry:
+
+```
+regctl artifact list docker.io/planetaryutilities/kotar:<version>-static
+```
+
+The SBOMs cover the image's operating-system packages and files. Third-party components bundled into the application are listed in `/THIRD_PARTY_NOTICES.txt`, served by every Kotar deployment.
 
 ---
 

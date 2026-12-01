@@ -1,6 +1,6 @@
-# Starforge WebIDE Support Policy
+# Starforge Kotar Support Policy
 
-This repository provides public community support and documentation for **Starforge WebIDE**.
+This repository provides public community support and documentation for **Starforge Kotar**.
 
 GitHub Issues may be used to report problems, request enhancements, and identify documentation issues.
 
@@ -11,7 +11,7 @@ GitHub Issues may be used to report problems, request enhancements, and identify
 Public GitHub Issues are appropriate for:
 
 - Reproducible software defects
-- Unexpected WebIDE behavior
+- Unexpected Kotar behavior
 - User-interface problems
 - Browser compatibility issues
 - SysML v2 editing problems
@@ -40,7 +40,7 @@ If an existing issue matches your problem, please add relevant information there
 
 For technical problems, please provide as much of the following information as possible:
 
-- Starforge WebIDE version
+- Starforge Kotar version
 - Browser name and version
 - Operating system
 - Description of the problem
@@ -140,7 +140,7 @@ Issues may be closed for reasons including:
 - Documentation updated
 - Feature request recorded
 - Not currently planned
-- Outside the scope of Starforge WebIDE
+- Outside the scope of Starforge Kotar
 
 Where practical, we will explain the reason when closing an issue.
 
